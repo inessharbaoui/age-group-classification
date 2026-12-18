@@ -1,0 +1,8 @@
+Line statistics: {'box_lines': 33863, 'too_small_skipped': 36710, 'polygon_lines': 16077}
+Crops per class: {'adult': 7539, 'child': 3896, 'elderly': 1795} | total: 13230
+train {'adult': 5793, 'child': 3507, 'elderly': 1350}
+valid {'adult': 1238, 'child': 256, 'elderly': 269}
+test {'adult': 508, 'child': 133, 'elderly': 176}
+Unique source photos for adult : 856
+Unique source photos for child : 735
+Unique source photos for elderly : 357

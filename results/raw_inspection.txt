@@ -1,0 +1,23 @@
+
+[train]
+  images: 3276 | label files: 3276
+  unique source photos: 1092
+  empty label files: 3 | lines not in 5-value format: 12105
+  boxes per class: {'child': 22800, 'adult': 7506, 'elderly': 159}
+
+[valid]
+  images: 315 | label files: 315
+  unique source photos: 315
+  empty label files: 0 | lines not in 5-value format: 2606
+  boxes per class: {'child': 1626, 'adult': 610, 'elderly': 11}
+
+[test]
+  images: 158 | label files: 158
+  unique source photos: 158
+  empty label files: 0 | lines not in 5-value format: 1366
+  boxes per class: {'child': 863, 'adult': 282, 'elderly': 6}
+
+Source photos shared between folders:
+  train & valid: 0
+  train & test : 0
+  valid & test : 0

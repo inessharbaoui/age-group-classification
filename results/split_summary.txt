@@ -1,0 +1,29 @@
+Shared source photos (train&valid, train&test, valid&test): [0, 0, 0]
+
+Crops per split:
+split
+train    9262
+test     2645
+valid    1323
+Name: count, dtype: int64
+
+Share per split (%):
+split
+train    70.0
+test     20.0
+valid    10.0
+Name: proportion, dtype: float64
+
+Crops per split and class:
+label  adult  child  elderly
+split                       
+test    1507    778      360
+train   5278   2729     1255
+valid    754    389      180
+
+Unique source photos per split:
+split
+test     240
+train    830
+valid    120
+Name: source, dtype: int64

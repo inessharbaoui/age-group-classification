@@ -1,0 +1,28 @@
+{
+  "knn": {
+    "features": "color",
+    "params": {
+      "k": 1,
+      "metric": "manhattan"
+    },
+    "macro_f1": 0.7865099802891016,
+    "accuracy": 0.8211586901763224
+  },
+  "tree": {
+    "features": "color",
+    "params": {
+      "max_depth": 20,
+      "criterion": "entropy"
+    },
+    "macro_f1": 0.687166124325946,
+    "accuracy": 0.7309823677581864
+  },
+  "nb": {
+    "features": "hog+color",
+    "params": {
+      "var_smoothing": 0.001
+    },
+    "macro_f1": 0.6666307359971971,
+    "accuracy": 0.7022670025188917
+  }
+}

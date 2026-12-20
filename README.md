@@ -1,8 +1,5 @@
 # Classification d'images : enfant, adulte ou personne âgée
 
-Projet de Machine Learning 2, Master 2 Data Science et Développement logiciel, ESEN.
-Auteure : Ines Harbaoui. Encadrant : Dr Riadh Bouslimi. Décembre 2026.
-
 ## Objectif
 
 À partir du recadrage d'une personne, prédire son groupe d'âge (enfant, adulte ou personne âgée)
